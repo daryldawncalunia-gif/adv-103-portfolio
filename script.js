@@ -1,16 +1,4 @@
-/* ==========================================
-   EDUCATIONAL TOUR PORTFOLIO
-   DARYL DAWN D. CALUNIA
-   Theme: "Sun & Sea" travel journal
-   Interactions: navigation, scroll spy,
-   reveal animations, gallery filters, lightbox
-========================================== */
-
 document.addEventListener("DOMContentLoaded", function () {
-
-    /* ======================================
-       MOBILE NAVIGATION
-    ====================================== */
 
     const navToggle = document.getElementById("navToggle");
     const navMenu = document.getElementById("navMenu");
@@ -45,10 +33,6 @@ document.addEventListener("DOMContentLoaded", function () {
             if (event.key === "Escape") closeMenu();
         });
     }
-
-    /* ======================================
-       SCROLL SPY + HEADER STATE + BACK TO TOP
-    ====================================== */
 
     const sections = Array.from(document.querySelectorAll("main section[id]"));
     const siteHeader = document.getElementById("siteHeader");
@@ -116,10 +100,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    /* ======================================
-       REVEAL ON SCROLL
-    ====================================== */
-
     const revealItems = Array.from(document.querySelectorAll(".reveal"));
     const prefersReducedMotion =
         window.matchMedia &&
@@ -146,10 +126,6 @@ document.addEventListener("DOMContentLoaded", function () {
             revealObserver.observe(item);
         });
     }
-
-    /* ======================================
-       LIGHTBOX
-    ====================================== */
 
     const lightbox = document.getElementById("lightbox");
     const lightboxImage = document.getElementById("lightboxImage");
@@ -236,10 +212,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 
-    /* ======================================
-       GALLERY FILTERS
-    ====================================== */
-
     const filterButtons = Array.from(document.querySelectorAll(".filter[data-filter]"));
     const photoItems = Array.from(document.querySelectorAll(".photo-item"));
 
@@ -261,10 +233,6 @@ document.addEventListener("DOMContentLoaded", function () {
             applyFilter(button.dataset.filter);
         });
     });
-
-    /* ======================================
-       GALLERY LIGHTBOX
-    ====================================== */
 
     photoItems.forEach(function (item) {
         const img = item.querySelector("img");
@@ -300,11 +268,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
-    /* ======================================
-       DETAIL IMAGE LIGHTBOX GROUPS
-       (journal notes, certificate, project photos)
-    ====================================== */
-
     const detailImages = Array.from(document.querySelectorAll(".lb-img"));
     const detailGroups = {};
 
@@ -332,8 +295,6 @@ document.addEventListener("DOMContentLoaded", function () {
             index = detailGroups[group].length - 1;
         }
 
-        // Remember the photo's position in its group (same image used
-        // twice, e.g. in the project collage and thumbnail row, counts once)
         img.dataset.detailIndex = String(index);
     });
 

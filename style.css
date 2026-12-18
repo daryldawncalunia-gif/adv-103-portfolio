@@ -1,10 +1,3 @@
-/* ==========================================
-   EDUCATIONAL TOUR PORTFOLIO
-   DARYL DAWN D. CALUNIA
-   Theme: "Sun & Sea" travel journal
-   Paper · Deep green · Terracotta · Sun yellow
-========================================== */
-
 * {
     margin: 0;
     padding: 0;
@@ -75,10 +68,6 @@ button {
 main {
     padding-top: var(--header-h);
 }
-
-/* ==========================================
-   HEADER / NAVIGATION
-========================================== */
 
 .site-header {
     position: fixed;
@@ -188,10 +177,6 @@ main {
     background: var(--ink);
     transition: transform 0.3s ease, opacity 0.3s ease;
 }
-
-/* ==========================================
-   SHARED PIECES
-========================================== */
 
 .section {
     position: relative;
@@ -382,8 +367,6 @@ main {
     transform: translateY(-3px);
 }
 
-/* Reveal on scroll */
-
 .reveal {
     opacity: 0;
     transform: translateY(28px);
@@ -394,8 +377,6 @@ main {
     opacity: 1;
     transform: none;
 }
-
-/* Polaroid-style snapshot + washi tape */
 
 .snap {
     position: relative;
@@ -437,10 +418,6 @@ main {
     border-radius: 2px;
     box-shadow: 0 2px 6px rgba(18, 51, 44, 0.12);
 }
-
-/* ==========================================
-   HERO
-========================================== */
 
 .hero {
     position: relative;
@@ -538,8 +515,6 @@ main {
     color: var(--muted);
 }
 
-/* Hero collage */
-
 .hero-art {
     position: relative;
     min-height: 560px;
@@ -636,10 +611,6 @@ main {
     transform: rotate(-6deg);
 }
 
-/* ==========================================
-   TICKER
-========================================== */
-
 .ticker {
     overflow: hidden;
     padding: 14px 0;
@@ -679,10 +650,6 @@ main {
         transform: translateX(-50%);
     }
 }
-
-/* ==========================================
-   ABOUT
-========================================== */
 
 .about-grid {
     display: grid;
@@ -820,10 +787,6 @@ main {
     line-height: 1.45;
     color: var(--ink);
 }
-
-/* ==========================================
-   RESUME
-========================================== */
 
 .resume-grid {
     display: grid;
@@ -1041,10 +1004,6 @@ main {
     }
 }
 
-/* ==========================================
-   PROJECTS
-========================================== */
-
 .project-feature {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -1221,10 +1180,6 @@ main {
     font-weight: 700;
 }
 
-/* ==========================================
-   DESTINATIONS
-========================================== */
-
 .dest-stack {
     display: flex;
     flex-direction: column;
@@ -1336,10 +1291,6 @@ main {
     font-size: 15px;
     line-height: 1.85;
 }
-
-/* ==========================================
-   JOURNAL
-========================================== */
 
 .journal-list {
     display: flex;
@@ -1461,10 +1412,6 @@ main {
 .journal-text p:last-child {
     margin-bottom: 0;
 }
-
-/* ==========================================
-   GALLERY
-========================================== */
 
 .filter-bar {
     display: flex;
@@ -1605,10 +1552,6 @@ main {
     }
 }
 
-/* ==========================================
-   REFLECTION
-========================================== */
-
 .reflection-card {
     position: relative;
     overflow: hidden;
@@ -1687,10 +1630,6 @@ main {
     margin-bottom: 0;
 }
 
-/* ==========================================
-   FOOTER
-========================================== */
-
 .site-footer {
     padding: 54px 0 28px;
     background: var(--ink);
@@ -1756,10 +1695,6 @@ main {
     font-weight: 700;
 }
 
-/* ==========================================
-   BACK TO TOP
-========================================== */
-
 .to-top {
     position: fixed;
     right: clamp(16px, 2.4vw, 28px);
@@ -1796,10 +1731,6 @@ main {
     width: 20px;
     height: 20px;
 }
-
-/* ==========================================
-   LIGHTBOX
-========================================== */
 
 .lightbox {
     position: fixed;
@@ -1907,10 +1838,6 @@ main {
 .lightbox-nav[hidden] {
     display: none;
 }
-
-/* ==========================================
-   RESPONSIVE
-========================================== */
 
 @media (max-width: 1024px) {
 
@@ -2178,10 +2105,6 @@ main {
         font-size: 24px;
     }
 }
-
-/* ==========================================
-   REDUCED MOTION
-========================================== */
 
 @media (prefers-reduced-motion: reduce) {
 
