@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Daryl Dawn D. Calunia's Educational Tour Portfolio – a travel-journal style website featuring destinations, journals, certificate, photos, and reflections from our educational tour in Davao City.">
+    <meta name="theme-color" content="#11312A">
+
+    <title>Daryl Dawn D. Calunia | Educational Tour Portfolio</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Caveat:wght@600;700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ==========================================
+     HEADER / NAVIGATION
+=========================================== -->
+<header class="site-header" id="siteHeader">
+    <div class="nav-wrap">
+        <a href="#home" class="brand" aria-label="Daryl – back to top">Daryl<span>.</span></a>
+
+        <button class="nav-burger" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav" id="navMenu" aria-label="Primary navigation">
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#destinations">Destinations</a>
+            <a class="nav-link" href="#journal">Journal</a>
+            <a class="nav-link" href="#gallery">Gallery</a>
+            <a class="nav-link" href="#reflection">Reflection</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- ==========================================
+         HERO
+    =========================================== -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+
+            <div class="hero-copy">
+                <span class="badge"><i></i> ADV103 &nbsp;·&nbsp; Educational Tour 2026</span>
+
+                <h1>
+                    Discovering<br>
+                    <em>Davao</em> City
+                </h1>
+
+                <p class="hero-scribble">~ a travel &amp; learning journal by Daryl Dawn</p>
+
+                <p class="hero-desc">
+                    A journey of industry exposure, technological discoveries,
+                    meaningful learning experiences, and insights beyond the classroom.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#about">
+                        Explore my journey
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </a>
+                    <a class="btn btn-ghost" href="#journal">Read my journal</a>
+                </div>
+
+                <ul class="hero-stats">
+                    <li><strong>03</strong><span>Stops visited</span></li>
+                    <li><strong>01</strong><span>Certificate</span></li>
+                    <li><strong>2026</strong><span>Tour year</span></li>
+                </ul>
+            </div>
+
+            <div class="hero-art">
+                <span class="art-blob" aria-hidden="true"></span>
+                <span class="art-ring" aria-hidden="true"></span>
+                <span class="art-sun" aria-hidden="true"></span>
+
+                <figure class="snap snap-main">
+                    <span class="tape" aria-hidden="true"></span>
+                    <img src="images/dest-vitro.jpg" alt="Educational tour group photo at VITRO Davao">
+                    <figcaption>VITRO Davao · 2026</figcaption>
+                </figure>
+
+                <figure class="snap snap-sub">
+                    <span class="tape" aria-hidden="true"></span>
+                    <img src="images/dest-jairosoft.jpg" alt="Jairosoft JIT building during the educational tour">
+                    <figcaption>Jairosoft JIT</figcaption>
+                </figure>
+
+                <span class="hero-sticker s1">Educational Tour ✦</span>
+                <span class="hero-sticker s2">Davao City</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         TICKER
+    =========================================== -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <div class="ticker-group">
+                <span>Educational Tour 2026</span><i>✦</i>
+                <span>Davao City</span><i>✦</i>
+                <span>VITRO Davao – ePLDT</span><i>✦</i>
+                <span>Jairosoft JIT</span><i>✦</i>
+                <span>Buffet 101</span><i>✦</i>
+                <span>ADV103</span><i>✦</i>
+                <span>Holy Cross of Davao College</span><i>✦</i>
+            </div>
+            <div class="ticker-group">
+                <span>Educational Tour 2026</span><i>✦</i>
+                <span>Davao City</span><i>✦</i>
+                <span>VITRO Davao – ePLDT</span><i>✦</i>
+                <span>Jairosoft JIT</span><i>✦</i>
+                <span>Buffet 101</span><i>✦</i>
+                <span>ADV103</span><i>✦</i>
+                <span>Holy Cross of Davao College</span><i>✦</i>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         ABOUT
+    =========================================== -->
+    <section id="about" class="section">
+        <div class="container about-grid">
+
+            <div class="about-art reveal">
+                <span class="about-blob" aria-hidden="true"></span>
+                <div class="about-frame">
+                    <img src="images/about-me.jpg" alt="Daryl with classmates at VITRO Davao during the educational tour">
+                </div>
+                <span class="about-sticker">
+                    <small>Tour stop 01</small>
+                    <strong>VITRO Davao</strong>
+                </span>
+                <svg class="about-spark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+                    <path d="M32 6v16M32 42v16M6 32h16M42 32h16M14 14l11 11M39 39l11 11M50 14L39 25M25 39L14 50"/>
+                </svg>
+            </div>
+
+            <div class="about-copy reveal">
+                <p class="kicker"><span>01</span> About Me</p>
+                <h2 class="h2">Getting to <em>know me</em></h2>
+                <p class="about-name">Daryl Dawn D. Calunia</p>
+
+                <p class="about-text">
+                    I am an Information Technology student at Holy Cross of Davao
+                    College with an interest in technology, creativity, and continuous
+                    learning. I completed my Senior High School under the ICT – Computer
+                    Systems Servicing strand at Davao City National High School, and I
+                    value opportunities that allow me to develop my knowledge,
+                    strengthen my skills, and gain meaningful experiences.
+                </p>
+                <p class="about-text">
+                    Through academic projects and educational experiences, I continue
+                    to explore how technology can be applied to real-world situations
+                    while developing my abilities in troubleshooting, system
+                    development, problem-solving, and collaboration.
+                </p>
+                <p class="about-text">
+                    This portfolio presents my academic journey, accomplishments,
+                    projects, and experiences throughout my educational tour.
+                </p>
+
+                <div class="fact-grid">
+                    <div class="fact">
+                        <span>School</span>
+                        <strong>Holy Cross of Davao College</strong>
+                    </div>
+                    <div class="fact">
+                        <span>Program</span>
+                        <strong>BS Information Technology (BSIT)</strong>
+                    </div>
+                    <div class="fact">
+                        <span>Interest</span>
+                        <strong>Technology &amp; System Development</strong>
+                    </div>
+                    <div class="fact">
+                        <span>Location</span>
+                        <strong>Davao City, Philippines</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECTS
+    =========================================== -->
+    <section id="projects" class="section section-mint">
+        <div class="container">
+
+            <div class="section-head reveal">
+                <div>
+                    <p class="kicker"><span>02</span> Projects</p>
+                    <h2 class="h2">Things I've <em>built</em></h2>
+                </div>
+                <p class="section-lead">
+                    Academic and personal projects where I put my creativity,
+                    skills, and learnings into practice.
+                </p>
+            </div>
+
+            <article class="project-feature reveal">
+                <div class="project-visual">
+                    <div class="project-gallery">
+                        <figure class="project-shot shot-back">
+                            <img class="lb-img" data-group="project" data-caption="Popsicle Stick Automatic Gate · Front view with the HC-SR04 ultrasonic sensor, micro servo, and colorful fenced yard." src="images/project-5.jpg" alt="Front view of the popsicle stick automatic gate project with an ultrasonic sensor and micro servo">
+                        </figure>
+                        <figure class="project-shot shot-front">
+                            <img class="lb-img" data-group="project" data-caption="Popsicle Stick Automatic Gate · Close-up of the HC-SR04 ultrasonic sensor and micro servo mounted on the model." src="images/project-4.jpg" alt="Close-up of the HC-SR04 ultrasonic sensor and micro servo attached to the popsicle stick house">
+                        </figure>
+                        <span class="project-badge">Automatic Gate ✦</span>
+                    </div>
+
+                    <div class="project-thumbs" aria-label="More project photos">
+                        <img class="project-thumb lb-img" data-group="project" data-caption="Popsicle Stick Automatic Gate · Front view with the HC-SR04 ultrasonic sensor, micro servo, and colorful fenced yard." src="images/project-5.jpg" alt="Front view of the popsicle stick automatic gate project">
+                        <img class="project-thumb lb-img" data-group="project" data-caption="Popsicle Stick Automatic Gate · Close-up of the HC-SR04 ultrasonic sensor and micro servo." src="images/project-4.jpg" alt="Close-up of the HC-SR04 ultrasonic sensor and micro servo">
+                        <img class="project-thumb lb-img" data-group="project" data-caption="Popsicle Stick Automatic Gate · Arduino board, jumper wires, and servo inside the model." src="images/project-3.jpg" alt="Arduino board with jumper wires and a servo inside the popsicle stick house">
+                        <img class="project-thumb lb-img" data-group="project" data-caption="Popsicle Stick Automatic Gate · Colorful roof, handmade ladder, and fenced yard." src="images/project-1.jpg" alt="Colorful roof, handmade ladder, and fenced yard of the popsicle stick house">
+                        <img class="project-thumb lb-img" data-group="project" data-caption="Popsicle Stick Automatic Gate · Side view showing the roof, ladder, and colorful fence." src="images/project-2.jpg" alt="Side view of the popsicle stick house showing its roof, ladder, and colorful fence">
+                    </div>
+                </div>
+
+                <div class="project-info">
+                    <p class="project-index">PROJECT 01</p>
+                    <h3>Popsicle Stick <em>Automatic Gate</em></h3>
+                    <p class="project-desc">
+                        A miniature automatic gate handcrafted from recycled popsicle
+                        sticks and cardboard — a colorful house model with a pitched
+                        roof, windows, a handmade ladder, and a fenced yard. An Arduino
+                        board, an HC-SR04 ultrasonic sensor, and a micro servo work
+                        together to open and close the gate automatically when someone
+                        or something comes near, turning everyday craft materials into
+                        a simple hands-on electronics prototype.
+                    </p>
+                    <ul class="tag-list">
+                        <li>Arduino</li>
+                        <li>HC-SR04 Sensor</li>
+                        <li>Micro Servo</li>
+                        <li>Automatic Gate</li>
+                        <li>Recycled Materials</li>
+                    </ul>
+                    <p class="project-hint">Tap any photo to view the full project gallery ✦</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         DESTINATIONS
+    =========================================== -->
+    <section id="destinations" class="section section-dark on-dark">
+        <div class="container">
+
+            <div class="section-head reveal">
+                <div>
+                    <p class="kicker"><span>03</span> Destinations</p>
+                    <h2 class="h2">Places that <em>taught us</em></h2>
+                </div>
+                <p class="section-lead">
+                    Three stops, countless learnings — the places that made our
+                    educational tour in Davao City unforgettable.
+                </p>
+            </div>
+
+            <div class="dest-stack">
+
+                <article class="dest-card reveal">
+                    <div class="dest-media">
+                        <img src="images/dest-vitro.jpg" alt="Educational tour group at VITRO Davao">
+                    </div>
+                    <div class="dest-body">
+                        <div class="dest-top">
+                            <span class="dest-num">01</span>
+                            <span class="dest-tag">Technology Facility</span>
+                        </div>
+                        <h3>VITRO Davao <em>– ePLDT</em></h3>
+                        <p>
+                            An educational destination that introduced us to a
+                            professional technology environment and the importance of
+                            IT infrastructure in supporting modern digital services.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="dest-card reveal">
+                    <div class="dest-media">
+                        <img class="pos-top" src="images/dest-jairosoft.jpg" alt="Educational tour group in front of the Jairosoft JIT building">
+                    </div>
+                    <div class="dest-body">
+                        <div class="dest-top">
+                            <span class="dest-num">02</span>
+                            <span class="dest-tag">IT Industry Visit</span>
+                        </div>
+                        <h3>Jairosoft <em>JIT</em></h3>
+                        <p>
+                            A valuable stop that highlighted the importance of
+                            technology, innovation, and applying IT knowledge in
+                            professional environments.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="dest-card reveal">
+                    <div class="dest-media">
+                        <img src="images/gallery-bus-2.jpg" alt="Classmates and teachers smiling inside the Golden Dragon tour bus">
+                    </div>
+                    <div class="dest-body">
+                        <div class="dest-top">
+                            <span class="dest-num">03</span>
+                            <span class="dest-tag">Travel Experience</span>
+                        </div>
+                        <h3>Tour Bus <em>Experience</em></h3>
+                        <p>
+                            The rides in between our stops — waiting moments, shared
+                            laughs, and memories made while traveling together as a
+                            class.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         JOURNAL
+    =========================================== -->
+    <section id="journal" class="section">
+        <div class="container">
+
+            <div class="section-head reveal">
+                <div>
+                    <p class="kicker"><span>04</span> Journal</p>
+                    <h2 class="h2">Notes from the <em>road</em></h2>
+                </div>
+                <p class="section-lead">
+                    My handwritten notes and certificate from the tour —
+                    straight from my journal.
+                </p>
+            </div>
+
+            <div class="journal-list">
+
+                <!-- ENTRY 01 -->
+                <article class="journal-entry reveal">
+                    <div class="journal-photos">
+                        <figure class="snap tilt-l">
+                            <span class="tape" aria-hidden="true"></span>
+                            <img class="lb-img" data-lb="journal-vitro" src="images/journal-vitro.jpg" alt="Handwritten journal notes from PLDT VITRO">
+                            <figcaption>PLDT VITRO notes ✎</figcaption>
+                        </figure>
+                        <figure class="snap tilt-r">
+                            <span class="tape" aria-hidden="true"></span>
+                            <img class="lb-img" data-lb="journal-jairosoft" src="images/journal-jairosoft.jpg" alt="Handwritten journal notes from Jairosoft">
+                            <figcaption>Jairosoft notes ✎</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="journal-text">
+                        <div class="journal-meta">
+                            <span class="j-num">01</span>
+                            <span class="j-label">Learning Experience</span>
+                            <time datetime="2026-11-25">Nov 25, 2026</time>
+                        </div>
+                        <h3>Educational Tour Journal</h3>
+                        <p>
+                            These are my handwritten notes and observations from our
+                            educational tour in Davao City on November 25, 2026. They
+                            document the important information I gathered from our
+                            visits to PLDT VITRO and Jairosoft.
+                        </p>
+                        <p>
+                            During our visit to PLDT VITRO, I learned that PLDT provides
+                            internet services for homes and workplaces, and that VITRO
+                            is a data center that provides important services for
+                            different companies. I also became familiar with terms like
+                            NFV, which means Network Function Virtualization, and PACU,
+                            which stands for Precision Air Conditioning Unit. I learned
+                            that data centers need proper cooling, backup systems, and
+                            fire protection to keep their equipment safe.
+                        </p>
+                        <p>
+                            At Jairosoft, I learned about Bubble — a user-friendly
+                            no-code platform that allows people to create applications
+                            and prototypes without needing advanced programming skills.
+                            It is easy to learn, offers a free plan for beginners, and
+                            lets users learn through courses and earn certificates.
+                        </p>
+                        <p>
+                            These experiences helped me understand how the concepts
+                            discussed in our ICT subjects are applied in actual
+                            professional environments.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- ENTRY 02 -->
+                <article class="journal-entry flip reveal">
+                    <div class="journal-photos single">
+                        <figure class="snap tilt-single">
+                            <span class="tape" aria-hidden="true"></span>
+                            <img class="lb-img" data-lb="certificate" src="images/certificate.jpg" alt="Certificate of Completion awarded to Daryl Dawn D. Calunia for the Educational Tour in Davao City">
+                            <figcaption>Certificate of Completion ✦</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="journal-text">
+                        <div class="journal-meta">
+                            <span class="j-num">02</span>
+                            <span class="j-label">Recognition</span>
+                            <time datetime="2026-11-25">Nov 25, 2026</time>
+                        </div>
+                        <h3>Certificate of Completion</h3>
+                        <p>
+                            This Certificate of Completion was awarded to me by World
+                            of Adventures Travel and Tours in recognition of my active
+                            participation, sincere effort, and meaningful attendance in
+                            the Educational Tour in Davao on November 25, 2026. The tour
+                            visited PLDT VITRO Inc. in Poblacion District, Davao City
+                            and Jairosoft Inc. in Buhangin, Davao City.
+                        </p>
+                        <p>
+                            This certificate represents an important part of my
+                            academic journey and serves as a reminder of the knowledge
+                            and practical insights I gained outside the classroom.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         GALLERY
+    =========================================== -->
+    <section id="gallery" class="section section-sand">
+        <div class="container">
+
+            <div class="section-head reveal">
+                <div>
+                    <p class="kicker"><span>05</span> Gallery</p>
+                    <h2 class="h2">Snapshots &amp; <em>memories</em></h2>
+                </div>
+                <p class="section-lead">
+                    Tap a photo to view it up close. Use the filters to browse
+                    the memories by stop.
+                </p>
+            </div>
+
+            <div class="filter-bar reveal" role="group" aria-label="Gallery filters">
+                <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All <span>7</span></button>
+                <button class="filter" type="button" data-filter="buffet" aria-pressed="false">Buffet 101 <span>2</span></button>
+                <button class="filter" type="button" data-filter="jairosoft" aria-pressed="false">Jairosoft JIT <span>1</span></button>
+                <button class="filter" type="button" data-filter="vitro" aria-pressed="false">PLDT / VITRO <span>2</span></button>
+                <button class="filter" type="button" data-filter="bus" aria-pressed="false">Bus Experience <span>2</span></button>
+            </div>
+
+            <div class="photo-grid reveal" id="photoGrid">
+
+                <figure class="photo-item" data-cat="buffet" data-caption="Buffet 101 · Food, friends, and memorable moments shared during our educational tour.">
+                    <img src="images/gallery-buffet-1.jpg" alt="Group selfie at Buffet 101 while eating with classmates" loading="lazy">
+                    <span class="photo-tag">Buffet 101</span>
+                    <figcaption>Food, friends &amp; happy moments</figcaption>
+                </figure>
+
+                <figure class="photo-item" data-cat="buffet" data-caption="Buffet 101 · Good food and lots of laughs with my classmates.">
+                    <img src="images/gallery-buffet-2.jpg" alt="Another group photo at Buffet 101 with plates of food on the table" loading="lazy">
+                    <span class="photo-tag">Buffet 101</span>
+                    <figcaption>Good food &amp; lots of laughs</figcaption>
+                </figure>
+
+                <figure class="photo-item" data-cat="jairosoft" data-caption="Jairosoft JIT · Learning about the IT industry through an educational company visit.">
+                    <img src="images/dest-jairosoft.jpg" alt="Big group photo in front of the Jairosoft JIT building" loading="lazy">
+                    <span class="photo-tag">Jairosoft JIT</span>
+                    <figcaption>Discovering the IT industry</figcaption>
+                </figure>
+
+                <figure class="photo-item" data-cat="vitro" data-caption="PLDT / VITRO Davao · Exploring telecommunications, networking, and modern technology.">
+                    <img src="images/dest-vitro.jpg" alt="Group photo at VITRO Davao" loading="lazy">
+                    <span class="photo-tag">PLDT / VITRO</span>
+                    <figcaption>Inside VITRO Davao</figcaption>
+                </figure>
+
+                <figure class="photo-item" data-cat="vitro" data-caption="PLDT / VITRO Davao · A group photo with our guide at the VITRO Davao lobby.">
+                    <img src="images/gallery-vitro.jpg" alt="Group photo with a guide at the VITRO Davao lobby" loading="lazy">
+                    <span class="photo-tag">PLDT / VITRO</span>
+                    <figcaption>With our guide at VITRO</figcaption>
+                </figure>
+
+                <figure class="photo-item" data-cat="bus" data-caption="Bus Experience · Full bus, full hearts — classmates and teachers sharing laughs inside the tour bus.">
+                    <img src="images/gallery-bus-2.jpg" alt="Classmates and teachers smiling inside the Golden Dragon tour bus" loading="lazy">
+                    <span class="photo-tag">Bus Experience</span>
+                    <figcaption>Full bus, full hearts</figcaption>
+                </figure>
+
+                <figure class="photo-item" data-cat="bus" data-caption="Bus Experience · Our journey, waiting moments, and memories while traveling together.">
+                    <img src="images/dest-bus.jpg" alt="Selfie with classmates beside the green tour bus" loading="lazy">
+                    <span class="photo-tag">Bus Experience</span>
+                    <figcaption>On the road together</figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         REFLECTION
+    =========================================== -->
+    <section id="reflection" class="section">
+        <div class="container">
+
+            <div class="reflection-card reveal">
+                <div class="reflection-head">
+                    <p class="kicker kicker-center"><span>06</span> Reflection</p>
+                    <h2 class="h2">What the tour <em>taught me</em></h2>
+                </div>
+
+                <div class="reflection-body">
+                    <p class="reflection-lead">Every stop taught me something that the classroom alone could not.</p>
+
+                    <p>
+                        Our educational tour in Davao City was a meaningful experience
+                        that allowed me to connect what I have learned in the classroom
+                        with real-world applications of Information Technology.
+                    </p>
+                    <p>
+                        During our visits to PLDT VITRO and Jairosoft, I gained a better
+                        understanding of how technology companies operate and how IT
+                        professionals use their knowledge, teamwork, and problem-solving
+                        skills to develop technological solutions.
+                    </p>
+                    <p>
+                        Seeing how data centers, networks, and software are managed in
+                        professional environments gave me a clearer picture of the
+                        skills and discipline needed in the IT industry.
+                    </p>
+                    <p>
+                        Overall, this educational tour broadened my knowledge and gave
+                        me a clearer perspective on the different career opportunities
+                        in the IT industry. It inspired me to continue improving my
+                        technical skills, gain more knowledge, and prepare myself for
+                        my future career.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- ==========================================
+     FOOTER
+=========================================== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div>
+                <a href="#home" class="brand brand-light">Daryl<span>.</span></a>
+                <p class="footer-note">
+                    Educational Tour Portfolio · ADV103<br>
+                    Holy Cross of Davao College · BS Information Technology
+                </p>
+            </div>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#journal">Journal</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reflection">Reflection</a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <strong>Daryl Dawn D. Calunia</strong>. All rights reserved.</p>
+            <p>Made with 🧡 for ADV103</p>
+        </div>
+    </div>
+</footer>
+
+<!-- ==========================================
+     BACK TO TOP
+=========================================== -->
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- ==========================================
+     LIGHTBOX
+=========================================== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo viewer">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Previous photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+        <img id="lightboxImage" src="" alt="">
+        <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Next photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
