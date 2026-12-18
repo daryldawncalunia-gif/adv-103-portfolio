@@ -13,7 +13,7 @@ handwritten-journal feel. Fonts: Bricolage Grotesque, Instrument Serif, Caveat, 
 
 ```
 portfolio/
-├── index.html        # Sections: Home, About, Projects, Destinations, Journal, Gallery, Reflection
+├── index.html        # Sections: Home, About, Resume, Projects, Destinations, Journal, Gallery, Reflection
 ├── style.css         # "Sun & Sea" theme, responsive layout
 ├── script.js         # Mobile nav, scroll spy, reveal animations, gallery filters + lightbox
 ├── favicon.svg
